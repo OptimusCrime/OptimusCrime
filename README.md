@@ -2,12 +2,12 @@
 
 - **[Forecast Guess](https://forecastguess.com/) – Daily forecast guessing game for three random cities around the world.**
 - **[Quizlista.no](https://quizlista.no/) – Quizzes all across Norway.**
-- [Solitaire Showdown](https://solitaire.optimuscrime.net/) – Reimplementation of the game Solitaire Showdown from MSN Messenger (multiplayer game).
-- [HLTV No Spoilers](https://optimuscrime.github.io/hltv-no-spoilers/) – Browse a team's matches on HLTV without getting the results spoiled ([source](https://github.com/OptimusCrime/hltv-no-spoilers)).
 
 <details>
-<summary>More websites…</summary>
+<summary>Show all (13)</summary>
 
+- [Solitaire Showdown](https://solitaire.optimuscrime.net/) – Reimplementation of the game Solitaire Showdown from MSN Messenger (multiplayer game).
+- [HLTV No Spoilers](https://optimuscrime.github.io/hltv-no-spoilers/) – Browse a team's matches on HLTV without getting the results spoiled ([source](https://github.com/OptimusCrime/hltv-no-spoilers)).
 - [Blu-ray Index](https://blu.optimuscrime.net) – A website that shows Blu-ray releases ([source](https://github.com/OptimusCrime/blu-ray-index)).
 - [FPL Live Match](https://fpl.optimuscrime.net) – Show FPL matches live with points for all players on the field ([source](https://github.com/OptimusCrime/fpl-live-match)).
 - [Noreg](https://noreg.optimuscrime.net/) – Tracking jogging and running exercises across Norway ([source](https://github.com/OptimusCrime/trdosl)).
@@ -23,20 +23,14 @@
 ### Other stuff
 
 - **[IdeaVim](https://github.com/OptimusCrime/ideavim) – My IdeaVim configuration.**
-- **[sunspot-core](https://github.com/OptimusCrime/sunspot-core) – REST API that calculates sun/shade times for a given location using LiDAR data.**
-- [OptimusDiff](https://github.com/OptimusCrime/opdiff) – A simple native macOS (Swift) application for quickly reviewing diffs. Useful when working with agentic development.
 - [Settlers 3 Ultimate Reverse Engineered](https://github.com/OptimusCrime/s3u-reverse) – Reimplementing The Settlers 3 – Ultimate Collection in modern C++, one function at a time, verified against the original game.
+- [OptimusDiff](https://github.com/OptimusCrime/opdiff) – A simple native macOS (Swift) application for quickly reviewing diffs. Useful when working with agentic development.
+- [sunspot-core](https://github.com/OptimusCrime/sunspot-core) – REST API that calculates sun/shade times for a given location using LiDAR data.
 
 ### iOS applications
 
 - **[Sunspot Oslo](https://apps.apple.com/us/app/sunspot-oslo/id6746675424) – Shows you where to find the sun in Oslo.**
 - [Solitaire Showdown!](https://apps.apple.com/us/app/solitaire-showdown/id6797620830) – iOS port of Solitaire Showdown, with play against a bot.
-
-<details>
-<summary>More iOS applications…</summary>
-
 - [Screenshot Organizer](https://apps.apple.com/us/app/simple-screenshot-organizer/id6769512021) – An application for categorizing and organizing images in the 'Screenshot' folder.
 - [Black Lady!](https://apps.apple.com/us/app/black-lady/id6763760556) – An application for keeping track of scores while playing Black Lady (Spar Dame).
 - [Boost Me](https://apps.apple.com/us/app/boost-me-boost-you/id6739365322) – A social game experiment.
-
-</details>
