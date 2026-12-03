@@ -4,7 +4,8 @@
 - **[Quizlista.no](https://quizlista.no/) – Quizzes all across Norway.**
 
 <details>
-<summary>Show all (13)</summary>
+<summary>Show all websites and web applications (13)</summary>
+<br>
 
 - [Solitaire Showdown](https://solitaire.optimuscrime.net/) – Reimplementation of the game Solitaire Showdown from MSN Messenger (multiplayer game).
 - [HLTV No Spoilers](https://optimuscrime.github.io/hltv-no-spoilers/) – Browse a team's matches on HLTV without getting the results spoiled ([source](https://github.com/OptimusCrime/hltv-no-spoilers)).
