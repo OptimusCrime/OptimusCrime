@@ -23,8 +23,8 @@
 ### Other stuff
 
 - **[IdeaVim](https://github.com/OptimusCrime/ideavim) – My IdeaVim configuration.**
-- [Settlers 3 Ultimate Reverse Engineered](https://github.com/OptimusCrime/s3u-reverse) – Reimplementing The Settlers 3 – Ultimate Collection in modern C++, one function at a time, verified against the original game.
-- [OptimusDiff](https://github.com/OptimusCrime/opdiff) – A simple native macOS (Swift) application for quickly reviewing diffs. Useful when working with agentic development.
+- [Settlers 3 Ultimate Reverse Engineered](https://github.com/OptimusCrime/s3u-reverse) – Reimplementing The Settlers 3 – Ultimate Collection in modern C++.
+- [OptimusDiff](https://github.com/OptimusCrime/opdiff) – A simple native macOS (Swift) application for quickly reviewing diffs.
 - [sunspot-core](https://github.com/OptimusCrime/sunspot-core) – REST API that calculates sun/shade times for a given location using LiDAR data.
 
 ### iOS applications
